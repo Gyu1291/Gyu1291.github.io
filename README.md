@@ -2,6 +2,10 @@
 
 [Explore the room](https://gyu1291.github.io/) · [About Me](https://gyu1291.github.io/#about) · [Papers](https://gyu1291.github.io/#papers) · [Posts](https://gyu1291.github.io/#posts)
 
-Click the monitor for my profile, the books for my research, or a framed print to read my posts. Select the headset to walk around the room. Use WASD to move and drag to look around. Press Esc to return to the full view.
+Click the monitor for my profile, the books for my research, or a framed print to read my posts.
+
+In a WebXR browser, select the headset on the shelf or choose **Enter VR** from the menu. Use the left stick to walk and the right stick to turn 30° at a time. Aim at an object and press the trigger to leave VR and open its page. Press B on the right controller or select the headset on the shelf to return to the room overview.
+
+On desktop and mobile, select the headset to walk around the room. Move with WASD or the touch joystick and drag to look around. Press Esc or use the exit button to return to the full view.
 
 This repository serves the standalone website from `index.html`. The other HTML files forward bookmarks from the previous site.
