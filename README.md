@@ -4,9 +4,9 @@
 
 Click the monitor for my profile, the books for my research, or a framed print to read my posts.
 
-In a WebXR browser, select the headset on the shelf or choose **Enter VR** from the menu. Use the left stick to walk and the right stick to turn 30° at a time. Aim at an object and press the trigger to leave VR and open its page. Press B on the right controller or select the headset on the shelf to return to the room overview.
+On a VR headset or a PC with immersive WebXR support, select the headset on the shelf or choose **Enter VR** from the menu. Use the left stick to walk and the right stick to turn 30° at a time. Aim at an object and press the trigger to leave VR and open its page. Press B on the right controller or select the headset on the shelf to return to the room overview.
 
-On desktop and mobile, select the headset to walk around the room. Move with WASD or the touch joystick and drag to look around. Press Esc or use the exit button to return to the full view.
+On phones and tablets, selecting the headset opens the touch controls directly. Use the joystick to move and drag to look around. On a desktop without VR, use WASD to walk. Select **Exit** or press Esc to return to the full view.
 
 ## Music
 
