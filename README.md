@@ -1,28 +1,7 @@
-# Soongyu Choi Static Blog
+# Soongyu Choi's Room
 
-This repository contains a GitHub Pages-ready static website built with plain HTML, CSS, and JavaScript.
+[Explore the room](https://gyu1291.github.io/) · [About Me](https://gyu1291.github.io/#about) · [Papers](https://gyu1291.github.io/#papers) · [Posts](https://gyu1291.github.io/#posts)
 
-## Structure
+Click the monitor for my profile, the books for my research, or a framed print to read my posts. Select the headset to walk around the room. Use WASD to move and drag to look around. Press Esc to return to the full view.
 
-- `index.html`: landing page
-- `about.html`: profile page
-- `publications.html`: conference and journal papers with modal details
-- `projects.html`: project gallery with modal details
-- `posts.html`: blog post list
-- `post.html`: markdown post renderer
-- `data.js`: generated metadata bundle used by the site
-- `publications/`: JSON sources for conference and journal entries
-- `projects/`: JSON sources for project entries
-- `posts/`: markdown sources for blog posts with front matter
-- `scripts/build-content.js`: content index generator
-- `assets/`: placeholder artwork and cover images
-
-## Publishing workflow
-
-1. Upload the repository to a GitHub repository.
-2. Enable GitHub Pages from the repository settings.
-3. Add a publication JSON file under `publications/conference/` or `publications/journal/`, a project JSON file under `projects/`, or a markdown post under `posts/`.
-4. Publications can use an `authors` array like `{ "name": "Soongyu Choi", "highlight": true }` and an `authorsNote` field like `"Co-first author"` to append a note after the full author list.
-5. Optionally add an `order` field to publication/project JSON files when you want a fixed display order.
-6. Run `npm run build:content` to regenerate `data.js`.
-7. Replace placeholder images and profile details as needed.
+This repository serves the standalone website from `index.html`. The other HTML files forward bookmarks from the previous site.
